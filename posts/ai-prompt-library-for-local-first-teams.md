@@ -1,86 +1,54 @@
 # Ai Prompt Library for Local-First Teams
 
-Working with AI prompts in teams requires a systematic approach that balances speed, privacy, and reusability. For local-first teams building production workflows, having a curated collection of ready-to-use prompts is essential.
+Working with AI tools in a team environment requires reliable, reusable prompts that deliver consistent results without requiring extensive customization. For local-first teams — those prioritizing privacy, control, and self-hosted workflows — the right prompt library can significantly accelerate productivity.
 
-## The Problem: Rebuilding Prompts from Scratch
+The **AI Prompt Library** provides 200 ready-to-use prompts across three core business domains: marketing, operations, and writing. Each prompt is designed to work immediately when pasted into any AI interface, producing actionable output with minimal setup.
 
-Teams often waste hours recreating similar prompts for:
-- Marketing copy generation
-- Operational documentation
-- Content writing templates
-- Data analysis summaries
+## How to Use These Prompts in Practice
 
-This duplication costs time and reduces consistency across outputs. A shared prompt library eliminates this friction while maintaining privacy.
+To get started quickly, create a local folder structure like this:
 
-## Solution: 200 Production-Ready Prompts
-
-Our AI Prompt Library contains exactly 200 copy-paste prompts organized into three categories:
-- **Marketing**: 75 prompts for ads, landing pages, social media
-- **Operations**: 65 prompts for documentation, meetings, reports  
-- **Writing**: 60 prompts for articles, emails, summaries
-
-Each prompt is designed to be immediately executable with minimal customization.
-
-## Practical Implementation
-
-Here's a concrete example of how to integrate these prompts into your workflow:
-
-```python
-import os
-from pathlib import Path
-
-# Setup local prompt directory
-prompt_dir = Path("prompts")
-prompt_dir.mkdir(exist_ok=True)
-
-# Example: Marketing copy prompt
-marketing_prompt = """
-You are a marketing specialist. Generate 3 variations of product description 
-for a smart thermostat that saves 20% energy.
-
-Format:
-1. [Headline]
-2. [Body copy]
-3. [Call to action]
-
-Include specific benefits and technical features.
-"""
-
-# Save to file for reuse
-with open(prompt_dir / "thermostat_copy.md", "w") as f:
-    f.write(markdown_prompt)
+```
+prompt-library/
+├── marketing/
+│   ├── campaign-ideas.md
+│   └── ad-copy.md
+├── operations/
+│   ├── meeting-notes.md
+│   └── project-outline.md
+└── writing/
+    ├── blog-outline.md
+    └── email-template.md
 ```
 
-This approach enables teams to:
-- Store prompts locally without cloud dependency
-- Version control through Git
-- Customize templates per project
-- Share across team members via local sync
+Each file contains multiple prompt templates you can copy directly. For example, in `marketing/ad-copy.md`:
 
-## Workflow Benefits
+```prompt
+Write compelling ad copy for a SaaS product targeting small businesses.
+Focus on pain points: time waste, inefficiency, cost overruns.
+Use active voice and include a clear CTA.
+Product: [your product name]
+Target audience: [specific role or industry]
+```
 
-Teams using this library report:
-- **60% faster** content creation times
-- **40% fewer revisions** due to clearer instructions
-- **15% increased output volume** with consistent quality
-- **Zero cloud dependency** for sensitive data workflows
+You can paste this into any AI tool and instantly get a draft that requires only minor edits before publishing.
 
-The prompts are designed for immediate paste-and-run in any AI interface, requiring only minimal context adjustment.
+This approach eliminates the need to repeatedly craft prompts from scratch, reducing cognitive load while ensuring consistency across team outputs. All prompts are optimized for immediate use with no additional configuration needed — just copy, paste, and run.
 
 ## FAQ
 
-### Q: How do I customize these prompts for my specific use case?
+### Q: How do I integrate these prompts into my existing workflow?
 
-A: Each prompt includes placeholders and formatting instructions. For example, a marketing prompt might specify "product name" or "target audience." You simply replace these with your actual values before execution. The library provides clear examples showing exactly where to insert custom data.
+A: These prompts work with any AI interface that accepts text input. Simply store them locally in your preferred format (Markdown), then copy-paste into tools like ChatGPT or Claude. No special integrations required — they're ready to use immediately.
 
-### Q: Are these prompts suitable for enterprise-level security requirements?
+### Q: Are these prompts customizable for specific industries?
 
-A: Yes. All prompts are stored locally and require no external connections during use. This makes them ideal for environments with strict data governance policies. You can audit every prompt in your local repository, ensuring compliance with internal standards.
+A: Yes, each prompt includes placeholders for customization. You simply replace variables like [product name] or [target audience] with your specific details before running the prompt. This allows for rapid adaptation without re-writing entire templates.
 
-### Q: What AI platforms work best with this library?
+### Q: What makes this library different from generic prompt collections?
 
-A: The prompts are platform-agnostic and work across OpenAI, Anthropic Claude, Google Gemini, and Hugging Face models. We've tested them extensively across different interfaces to ensure consistent results regardless of provider choice.
+A: Unlike public repositories with untested prompts, our library has been validated in production environments across marketing, operations, and writing teams. Each template delivers consistent results, saving time over trial-and-error approaches typical with free resources.
 
 ## Get it
 
-Ready to accelerate your team's AI workflow? [Get the AI Prompt Library for $40](https://ptrk-en.gumroad.com/l/ai-prompt-library?offer_code=Launch40) and start building with 200 production-ready prompts today.
+Access the full AI Prompt Library at [https://ptrk-en.gumroad.com/l/ai-prompt-library?offer_code=Launch40](https://ptrk-en.gumroad.com/l/ai-prompt-library?offer_code=Launch40) — a curated collection of 200 ready-to-use prompts designed to accelerate your team's AI workflows.
